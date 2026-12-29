@@ -73,90 +73,94 @@
 
 :root {
   /* madoromi by samhain (MPL-2.0), haru-hiru / haru-yoru */
-  --sakura:       light-dark(#aa6e89, #ffc5da);
-  --nadeshiko:    light-dark(#d64891, #ffadda);
-  --botan:        light-dark(#b25d9d, #fe8dc0);
-  --fuji:         light-dark(#6928bd, #ddb3ff);
-  --kikyo:        light-dark(#4760c0, #99b2f5);
-  --beni:         light-dark(#ce2700, #ff8b79);
-  --akane:        light-dark(#ee3244, #ffa2b5);
-  --kaki:         light-dark(#fd5217, #ffbb74);
-  --yamabuki:     light-dark(#bda343, #ffc849);
-  --wakaba:       light-dark(#5e8933, #c1dd4a);
-  --tokiwa:       light-dark(#009162, #7bd6b6);
-  --sora:         light-dark(#008bae, #88d9eb);
-  --ruri:         light-dark(#2678af, #60c9f3);
-  --ai:           light-dark(#1955bf, #6eadff);
-  --sumi:         light-dark(#584a5c, #e1d1e7);
-  --usuzumi1:     light-dark(#6b5d70, #cdbed3);
-  --usuzumi0:     light-dark(#77697c, #b7a8bd);
-  --kasure2:      light-dark(#877b8c, #9f93a4);
-  --kasure1:      light-dark(#998d9e, #8a7e8f);
-  --kasure0:      light-dark(#a99cad, #756a7a);
-  --nijimi2:      light-dark(#b8acbd, #615665);
-  --nijimi1:      light-dark(#c8bccd, #4e4352);
-  --nijimi0:      light-dark(#d9ccdd, #392e3c);
-  --kami:         light-dark(#f6eff8, #241c26);
-  --hyoshi:       light-dark(#ece5ef, #1c151f);
-  --chitsu:       light-dark(#e2dbe5, #160f18);
+  --sakura: light-dark(#aa6e89, #ffc5da);
+  --nadeshiko: light-dark(#d64891, #ffadda);
+  --botan: light-dark(#b25d9d, #fe8dc0);
+  --fuji: light-dark(#6928bd, #ddb3ff);
+  --kikyo: light-dark(#4760c0, #99b2f5);
+  --beni: light-dark(#ce2700, #ff8b79);
+  --akane: light-dark(#ee3244, #ffa2b5);
+  --kaki: light-dark(#fd5217, #ffbb74);
+  --yamabuki: light-dark(#bda343, #ffc849);
+  --wakaba: light-dark(#5e8933, #c1dd4a);
+  --tokiwa: light-dark(#009162, #7bd6b6);
+  --sora: light-dark(#008bae, #88d9eb);
+  --ruri: light-dark(#2678af, #60c9f3);
+  --ai: light-dark(#1955bf, #6eadff);
+  --sumi: light-dark(#584a5c, #e1d1e7);
+  --usuzumi1: light-dark(#6b5d70, #cdbed3);
+  --usuzumi0: light-dark(#77697c, #b7a8bd);
+  --kasure2: light-dark(#877b8c, #9f93a4);
+  --kasure1: light-dark(#998d9e, #8a7e8f);
+  --kasure0: light-dark(#a99cad, #756a7a);
+  --nijimi2: light-dark(#b8acbd, #615665);
+  --nijimi1: light-dark(#c8bccd, #4e4352);
+  --nijimi0: light-dark(#d9ccdd, #392e3c);
+  --kami: light-dark(#f6eff8, #241c26);
+  --hyoshi: light-dark(#ece5ef, #1c151f);
+  --chitsu: light-dark(#e2dbe5, #160f18);
 
-  --tint-fuji:          color-mix(in oklab, var(--fuji) 14%, var(--bg-main));
-  --tint-wakaba:        color-mix(in oklab, var(--wakaba) 14%, var(--bg-main));
-  --tint-beni:          color-mix(in oklab, var(--beni) 14%, var(--bg-main));
-  --tint-kaki:          color-mix(in oklab, var(--kaki) 14%, var(--bg-main));
-  --tint-tokiwa:        color-mix(in oklab, var(--tokiwa) 14%, var(--bg-main));
-  --tint-botan:         color-mix(in oklab, var(--botan) 14%, var(--bg-main));
-  --tint-sora:          color-mix(in oklab, var(--sora) 14%, var(--bg-main));
-  --tint-ai-strong:       color-mix(in oklab, var(--ai) 26%, var(--bg-main));
-  --tint-wakaba-strong:   color-mix(in oklab, var(--wakaba) 26%, var(--bg-main));
-  --tint-beni-strong:     color-mix(in oklab, var(--beni) 26%, var(--bg-main));
-  --tint-yamabuki-strong: color-mix(in oklab, var(--yamabuki) 26%, var(--bg-main));
+  --tint-fuji: color-mix(in oklab, var(--fuji) 14%, var(--bg-main));
+  --tint-wakaba: color-mix(in oklab, var(--wakaba) 14%, var(--bg-main));
+  --tint-beni: color-mix(in oklab, var(--beni) 14%, var(--bg-main));
+  --tint-kaki: color-mix(in oklab, var(--kaki) 14%, var(--bg-main));
+  --tint-tokiwa: color-mix(in oklab, var(--tokiwa) 14%, var(--bg-main));
+  --tint-botan: color-mix(in oklab, var(--botan) 14%, var(--bg-main));
+  --tint-sora: color-mix(in oklab, var(--sora) 14%, var(--bg-main));
+  --tint-ai-strong: color-mix(in oklab, var(--ai) 26%, var(--bg-main));
+  --tint-wakaba-strong: color-mix(in oklab, var(--wakaba) 26%, var(--bg-main));
+  --tint-beni-strong: color-mix(in oklab, var(--beni) 26%, var(--bg-main));
+  --tint-yamabuki-strong: color-mix(
+    in oklab,
+    var(--yamabuki) 26%,
+    var(--bg-main)
+  );
 
-  --bg-main:      var(--kami);
-  --bg-dim:       var(--hyoshi);
-  --fg-main:      var(--sumi);
-  --fg-dim:       var(--usuzumi0);
-  --fg-alt:       var(--usuzumi1);
-  --bg-active:    var(--nijimi1);
-  --bg-inactive:  var(--nijimi0);
-  --border:       var(--nijimi1);
+  --bg-main: var(--kami);
+  --bg-dim: var(--hyoshi);
+  --fg-main: var(--sumi);
+  --fg-dim: var(--usuzumi0);
+  --fg-alt: var(--usuzumi1);
+  --bg-active: var(--nijimi1);
+  --bg-inactive: var(--nijimi0);
+  --border: var(--nijimi1);
 
-  --cursor:       var(--sakura);
-  --err:          var(--beni);
-  --warning:      var(--yamabuki);
-  --info:         var(--sora);
+  --cursor: var(--sakura);
+  --err: var(--beni);
+  --warning: var(--yamabuki);
+  --info: var(--sora);
 
-  --fg-link:          var(--sora);
+  --fg-link: var(--sora);
   --fg-link-symbolic: var(--tokiwa);
-  --fg-link-visited:  var(--fuji);
+  --fg-link-visited: var(--fuji);
 
-  --bg-added:           color-mix(in oklab, var(--wakaba) 10%, var(--kami));
-  --fg-added:           var(--wakaba);
-  --fg-added-intense:   var(--wakaba);
-  --bg-changed:         color-mix(in oklab, var(--ai) 12%, var(--kami));
-  --fg-changed:         var(--ai);
+  --bg-added: color-mix(in oklab, var(--wakaba) 10%, var(--kami));
+  --fg-added: var(--wakaba);
+  --fg-added-intense: var(--wakaba);
+  --bg-changed: color-mix(in oklab, var(--ai) 12%, var(--kami));
+  --fg-changed: var(--ai);
   --fg-changed-intense: var(--ai);
-  --bg-removed:         color-mix(in oklab, var(--beni) 10%, var(--kami));
-  --fg-removed:         var(--beni);
+  --bg-removed: color-mix(in oklab, var(--beni) 10%, var(--kami));
+  --fg-removed: var(--beni);
   --fg-removed-intense: var(--beni);
 
-  --builtin:       var(--beni);
-  --comment:       var(--kasure2);
-  --constant:      var(--kaki);
-  --docstring:     var(--wakaba);
-  --fnname:        var(--ai);
-  --keyword:       var(--fuji);
-  --preprocessor:  var(--tokiwa);
-  --property:      var(--ruri);
-  --rx-backslash:  var(--botan);
-  --rx-construct:  var(--botan);
-  --string:        var(--wakaba);
-  --type:          var(--yamabuki);
-  --variable:      var(--sumi);
-  --variable-use:  var(--sumi);
-  --docmarkup:     var(--botan);
+  --builtin: var(--beni);
+  --comment: var(--kasure2);
+  --constant: var(--kaki);
+  --docstring: var(--wakaba);
+  --fnname: var(--ai);
+  --keyword: var(--fuji);
+  --preprocessor: var(--tokiwa);
+  --property: var(--ruri);
+  --rx-backslash: var(--botan);
+  --rx-construct: var(--botan);
+  --string: var(--wakaba);
+  --type: var(--yamabuki);
+  --variable: var(--sumi);
+  --variable-use: var(--sumi);
+  --docmarkup: var(--botan);
 
-  --prose-table:   var(--fg-alt);
+  --prose-table: var(--fg-alt);
 
   --rainbow-0: var(--sumi);
   --rainbow-1: var(--fuji);
@@ -168,34 +172,46 @@
 
   --fg-heading: var(--fuji);
 
-  --fg-button-active:   var(--fg-main);
+  --fg-button-active: var(--fg-main);
   --fg-button-inactive: var(--fg-dim);
-  --bg-button-active:   var(--bg-active);
+  --bg-button-active: var(--bg-active);
   --bg-button-inactive: var(--bg-dim);
 
-  --term-black:          var(--nijimi1);
-  --term-red:            var(--beni);
-  --term-green:          var(--wakaba);
-  --term-yellow:         var(--yamabuki);
-  --term-blue:           var(--ai);
-  --term-magenta:        var(--botan);
-  --term-cyan:           var(--tokiwa);
-  --term-white:          var(--usuzumi1);
-  --term-black-bright:   var(--nijimi2);
-  --term-white-bright:   var(--usuzumi0);
-  --term-red-bright:     light-dark(hsl(from var(--beni) h s calc(l - 6)),
-                                    hsl(from var(--beni) h s calc(l + 6)));
-  --term-green-bright:   light-dark(hsl(from var(--wakaba) h s calc(l - 6)),
-                                    hsl(from var(--wakaba) h s calc(l + 6)));
-  --term-yellow-bright:  light-dark(hsl(from var(--yamabuki) h s calc(l - 6)),
-                                    hsl(from var(--yamabuki) h s calc(l + 6)));
-  --term-blue-bright:    light-dark(hsl(from var(--ai) h s calc(l - 6)),
-                                    hsl(from var(--ai) h s calc(l + 6)));
-  --term-magenta-bright: light-dark(hsl(from var(--botan) h s calc(l - 6)),
-                                    hsl(from var(--botan) h s calc(l + 6)));
-  --term-cyan-bright:    light-dark(hsl(from var(--tokiwa) h s calc(l - 6)),
-                                    hsl(from var(--tokiwa) h s calc(l + 6)));
-  
+  --term-black: var(--nijimi1);
+  --term-red: var(--beni);
+  --term-green: var(--wakaba);
+  --term-yellow: var(--yamabuki);
+  --term-blue: var(--ai);
+  --term-magenta: var(--botan);
+  --term-cyan: var(--tokiwa);
+  --term-white: var(--usuzumi1);
+  --term-black-bright: var(--nijimi2);
+  --term-white-bright: var(--usuzumi0);
+  --term-red-bright: light-dark(
+    hsl(from var(--beni) h s calc(l - 6)),
+    hsl(from var(--beni) h s calc(l + 6))
+  );
+  --term-green-bright: light-dark(
+    hsl(from var(--wakaba) h s calc(l - 6)),
+    hsl(from var(--wakaba) h s calc(l + 6))
+  );
+  --term-yellow-bright: light-dark(
+    hsl(from var(--yamabuki) h s calc(l - 6)),
+    hsl(from var(--yamabuki) h s calc(l + 6))
+  );
+  --term-blue-bright: light-dark(
+    hsl(from var(--ai) h s calc(l - 6)),
+    hsl(from var(--ai) h s calc(l + 6))
+  );
+  --term-magenta-bright: light-dark(
+    hsl(from var(--botan) h s calc(l - 6)),
+    hsl(from var(--botan) h s calc(l + 6))
+  );
+  --term-cyan-bright: light-dark(
+    hsl(from var(--tokiwa) h s calc(l - 6)),
+    hsl(from var(--tokiwa) h s calc(l + 6))
+  );
+
   color-scheme: light dark;
   background: var(--bg-main);
   color: var(--fg-main);
@@ -220,12 +236,22 @@ h1, h2 {
     margin-top: -0.5em;
   }
 }
-h1, h2, h3, h4, h5, h6 { color: var(--fg-heading); }
+h1, h2, h3, h4, h5, h6 {
+  color: var(--fg-heading);
+}
 
-.yes { color: var(--wakaba); }
-.no { color: var(--beni); }
-.maybe { color: var(--yamabuki); }
-.example, .meta { color: var(--kikyo); }
+.yes {
+  color: var(--wakaba);
+}
+.no {
+  color: var(--beni);
+}
+.maybe {
+  color: var(--yamabuki);
+}
+.example, .meta {
+  color: var(--kikyo);
+}
 
 .clarity {
   font-family: var(--sans);
@@ -255,8 +281,12 @@ pre {
 .center {
   text-align: center;
 }
-    .fgmain { color: var(--fg-main) !important; }
-svg .fgmain { fill:  var(--fg-main) !important; }
+.fgmain {
+  color: var(--fg-main) !important;
+}
+svg .fgmain {
+  fill: var(--fg-main) !important;
+}
 
 li, dt, dd {
   margin-block: 0.5em;
@@ -265,9 +295,15 @@ li, dt, dd {
   margin-block: 0.2em;
 }
 
-a         { color: var(--fg-link);          }
-a:visited { color: var(--fg-link-visited);  }
-a:hover   { color: var(--fg-link-symbolic); }
+a {
+  color: var(--fg-link);
+}
+a:visited {
+  color: var(--fg-link-visited);
+}
+a:hover {
+  color: var(--fg-link-symbolic);
+}
 a#back {
   position: fixed;
   top: 4px;
@@ -284,10 +320,10 @@ th, td {
 th {
   text-align: left;
   background: var(--bg-inactive);
-  &[scope^=col], &:not([scope]) {
+  &[scope^="col"], &:not([scope]) {
     border-bottom: 1px solid var(--fg-alt);
   }
-  &[scope^=row] {
+  &[scope^="row"] {
     border-right: 1px solid var(--fg-alt);
   }
 }
@@ -318,13 +354,13 @@ nav a {
 }
 
 math {
-    font-size: 1.15em;
-    font-family: "STIX Two Math", math !important;
-    &[display=block] {
-        padding: 0;
-        text-align: left;
-        margin: 4px 0 4px 40px;
-    }
+  font-size: 1.15em;
+  font-family: "STIX Two Math", math !important;
+  &[display="block"] {
+    padding: 0;
+    text-align: left;
+    margin: 4px 0 4px 40px;
+  }
 }
 
 .dedent {
@@ -343,40 +379,70 @@ img, svg {
 
 /* syntax highlighting wheee */
 .builtin {
-    color: var(--builtin);
+  color: var(--builtin);
 }
 .comment {
   color: var(--comment);
   font-style: italic;
 }
-.constant     { color: var(--constant);     }
+.constant {
+  color: var(--constant);
+}
 .docstring {
   color: var(--docstring);
   font-style: italic;
 }
-.function     { color: var(--fnname);       }
+.function {
+  color: var(--fnname);
+}
 .keyword {
   color: var(--keyword);
 }
-.preprocessor { color: var(--preprocessor); }
-.property     { color: var(--property);     }
+.preprocessor {
+  color: var(--preprocessor);
+}
+.property {
+  color: var(--property);
+}
 .string {
   color: var(--string);
 }
 .type {
   color: var(--type);
 }
-.variable     { color: var(--variable);     }
-.variable-use { color: var(--variable-use); }
+.variable {
+  color: var(--variable);
+}
+.variable-use {
+  color: var(--variable-use);
+}
 .rx-backslash, .escape {
   color: var(--rx-backslash);
 }
-.rx-construct { color: var(--rx-construct); }
-.docmarkup    { color: var(--docmarkup);    }
-.rainbow0     { color: var(--rainbow-0);    }
-.rainbow1     { color: var(--rainbow-1);    }
-.rainbow2     { color: var(--rainbow-2);    }
-.rainbow3     { color: var(--rainbow-3);    }
-.rainbow4     { color: var(--rainbow-4);    }
-.rainbow5     { color: var(--rainbow-5);    }
-.rainbow6     { color: var(--rainbow-6);    }
+.rx-construct {
+  color: var(--rx-construct);
+}
+.docmarkup {
+  color: var(--docmarkup);
+}
+.rainbow0 {
+  color: var(--rainbow-0);
+}
+.rainbow1 {
+  color: var(--rainbow-1);
+}
+.rainbow2 {
+  color: var(--rainbow-2);
+}
+.rainbow3 {
+  color: var(--rainbow-3);
+}
+.rainbow4 {
+  color: var(--rainbow-4);
+}
+.rainbow5 {
+  color: var(--rainbow-5);
+}
+.rainbow6 {
+  color: var(--rainbow-6);
+}
